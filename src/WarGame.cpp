@@ -18,9 +18,9 @@ void WarGame::play() {
     }
     std::cout << "Game Over\n";
     if (playerA_.size() > playerB_.size())
-        std::cout << "Player A won with " << playerA_.size() << " cards!\n";
+        std::cout << "Player A wins with " << playerA_.size() << " cards!\n";
     else if (playerB_.size() > playerA_.size())
-        std::cout << "Player B won with " << playerB_.size() << " cards!\n";
+        std::cout << "Player B wins with " << playerB_.size() << " cards!\n";
     else
         std::cout << "It's a tie!\n";
 }
